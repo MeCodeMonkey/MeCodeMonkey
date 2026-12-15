@@ -2,7 +2,7 @@
 
 👋 **Hello there**... General Kenobi!
 
-![Robot Lightsaber Guy](https://tenor.com/bQBVw.gif)
+![Robot Lightsaber Guy](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDF5aHB4Ymdtcjk2dDQwdW16amFid3U0d3I5d3QwMXR2bGExY3ZwOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o84sH45tQ2FwoHn9e/giphy.gif)
 
 ## Man I hate coding
 
@@ -26,7 +26,7 @@ Ahhh, see it's funny, because that's a command... you get it, you get it.
 
 First up, I am a human - I know... THAT IS EXACTLY WHAT A BOT WOULD SAY!
 
-![bald man screams at child](https://tenor.com/tJaGZQQJxQ1.gif)
+![bald man screams at child](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG4xb3RibnAxZnprYzYxanU0Y3FteG0xZDI2aTJudWc0em1pcDR1aCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/35Uyt1ymDPEEpZYjOG/giphy.gif)
 
 Promise you I am, see here is one fact about me; I find the creation of systems through automation to be such an incredibly cool thing. See a bot can't be that uhh... Anyway, it combines security, networking, infrastructure, and management into cohesive object, that just works. Which is, pretty cool.
 
